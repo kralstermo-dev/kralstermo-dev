@@ -1,8 +1,6 @@
 <div align="center">
     <img src="assets/banner.svg" alt="Synthwave sunset with the name Morrmo" width="900">
     <br><br>
-    <img src="assets/downloads.svg" alt="Modrinth: 6k downloads">
-    <br><br>
 
 <h1>Hewo There, I'm Morrmo 👋</h1>
 
