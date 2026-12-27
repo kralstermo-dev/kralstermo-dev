@@ -1,15 +1,15 @@
 <div align="center">
-<img src="assets/banner.svg" alt="Synthwave sunset with the name Morrmo" width="900">
-<br><br>
-<img src="assets/downloads.svg" alt="Modrinth: 6k downloads">
-<br><br>
+    <img src="assets/banner.svg" alt="Synthwave sunset with the name Morrmo" width="900">
+    <br><br>
+    <img src="assets/downloads.svg" alt="Modrinth: 6k downloads">
+    <br><br>
 
 <h1>Hewo There, I'm Morrmo 👋</h1>
 
 <h3>About Me!</h3>
 <p>I am a young developer who loves to code (and cheese?)</p>
 <img src="https://flags.morrmo.com/c/chevron-rect/omni+nl.svg" width="90" height="60" alt="Omnisexual pride + Netherlands">
-
+        
 <br>
 
 <h2>My Hackatime stats</h2>
@@ -54,4 +54,3 @@ DESCRIPTION
 </p>
 -->
 </div>
-
